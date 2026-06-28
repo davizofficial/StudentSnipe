@@ -1,0 +1,28 @@
+# Virtual Environments
+venv/
+env/
+.venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# App Local Data (StudentSnipe)
+data/.cache.json
+data/.history.json
+
+# Exported Data (Biar file hasil export tidak ikut ke-push)
+*.csv
+# Hanya abaikan file txt hasil export, tapi pastikan requirements.txt tidak di-ignore
+*.txt
+!requirements.txt
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor Files
+.vscode/
+.idea/
+*.swp
