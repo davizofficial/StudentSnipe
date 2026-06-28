@@ -25,7 +25,9 @@ for module in required_modules:
 
 if missing_modules:
     print("\n\033[91m[!] Missing required dependencies.\033[0m")
-    print("    Please install them by running:")
+    print("    Pastikan Anda sudah mengaktifkan virtual environment dengan:")
+    print("    \033[93msource venv/bin/activate\033[0m")
+    print("    Lalu install dependencies dengan:")
     print("    \033[93mpip install -r requirements.txt\033[0m\n")
     sys.exit(1)
 
