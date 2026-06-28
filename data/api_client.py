@@ -1,4 +1,4 @@
-from pddiktipy import api
+from pddikti.api import api
 
 def format_mahasiswa_data(mhs):
     """Format data mahasiswa ke dictionary standar"""
@@ -37,7 +37,7 @@ def cari_mahasiswa(nama, return_all=False):
             return format_mahasiswa_data(hasil[0])
 
     except Exception as e:
-        print(f"\n Gagal ambil data melalui pddiktipy: {e}")
+        print(f"\n Gagal ambil data melalui pddikti lokal: {e}")
         return None
 
 def cari_mahasiswa_by_nim(nim):
@@ -66,5 +66,5 @@ def cari_mahasiswa_by_nim(nim):
         return format_mahasiswa_data(hasil[0])
 
     except Exception as e:
-        print(f"\n Gagal ambil data melalui pddiktipy: {e}")
+        print(f"\n Gagal ambil data melalui pddikti lokal: {e}")
         return None
