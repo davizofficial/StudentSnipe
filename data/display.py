@@ -35,7 +35,7 @@ def tampilkan_header():
                               =======-===l          |_|__|_|     \##`-"__,=======.###|##|
                                                                   \__,"          '======'
 
-     Doxing Student Indonesian Campus
+     Snipe Every Student in Indonesian Campus 1.0
 """
     
     console.print(banner, style="cyan")
