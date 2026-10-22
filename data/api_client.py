@@ -11,6 +11,16 @@ def format_mahasiswa_data(mhs):
         "Angkatan": mhs.get("angkatan", "-")
     }
 
+def _extract_mahasiswa_list(hasil_raw):
+    """Mengekstrak list data mahasiswa dari response API"""
+    if not hasil_raw:
+        return []
+    if isinstance(hasil_raw, dict):
+        return hasil_raw.get("data", [])
+    if isinstance(hasil_raw, list):
+        return hasil_raw
+    return []
+
 def cari_mahasiswa(nama, return_all=False):
     """
     Cari mahasiswa berdasarkan nama
@@ -24,7 +34,8 @@ def cari_mahasiswa(nama, return_all=False):
     """
     try:
         client = api()
-        hasil = client.search_mahasiswa(nama)
+        hasil_raw = client.search_mahasiswa(nama)
+        hasil = _extract_mahasiswa_list(hasil_raw)
         
         if not hasil or len(hasil) == 0:
             return None
@@ -52,7 +63,8 @@ def cari_mahasiswa_by_nim(nim):
     """
     try:
         client = api()
-        hasil = client.search_mahasiswa(nim)
+        hasil_raw = client.search_mahasiswa(nim)
+        hasil = _extract_mahasiswa_list(hasil_raw)
         
         if not hasil or len(hasil) == 0:
             return None
