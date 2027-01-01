@@ -1,10 +1,21 @@
 # StudentSnipe - Terminal-based Student Info Collector
 
+[![Status](https://img.shields.io/badge/Status-Archived-red)]()
 [![Python](https://img.shields.io/badge/Python-3.6%2B-blue?logo=python)](https://www.python.org/)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-informational)]()
 [![License](https://img.shields.io/badge/License-MIT-success)]()
-[![Build Status](https://img.shields.io/badge/Build-Passing-brightgreen)]()
 [![Views](https://komarev.com/ghpvc/?username=davizofficial&repo=StudentSnipe&label=Repository%20Views&color=blue)](https://github.com/davizofficial/StudentSnipe)
+
+> [!WARNING]
+> **This project has been archived and is no longer maintained.**
+>
+> **Reason:** The PDDIKTI backend endpoint used by this tool (`https://api-pddikti.kemdiktisaintek.go.id/pencarian/mhs/...`) has been decommissioned and now returns **HTTP 404 Not Found**.
+>
+> **Background & Policy Context:**
+> Under **Kemdiktisaintek** (Pusdatin PDDIKTI), public access to student records has been tightened for cybersecurity, personal data protection (UU PDP), and anti-scraping compliance:
+> - Unauthenticated public API endpoints previously used by community wrappers (`pddiktipy` / unofficial endpoints) are no longer openly accessible, and the web portal enforces bot mitigation (such as Cloudflare Turnstile / reCAPTCHA verification) as well as stricter query requirements.
+> - Programmatic access to PDDIKTI data (`by API`) is now restricted to official institutional requests with a formal cooperation agreement (PKS / NDA) through Pusdatin Kemdiktisaintek (`pusdatin@kemdiktisaintek.go.id`).
+> - For manual student data verification, please use the official PDDIKTI portal directly at [pddikti.kemdiktisaintek.go.id](https://pddikti.kemdiktisaintek.go.id/).
 
 ## Legal and Ethical Disclaimer
 
